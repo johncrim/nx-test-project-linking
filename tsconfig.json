@@ -1,13 +1,6 @@
 {
-  "extends": "./tsconfig.base.json",
+  "extends": "./eng/tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": [
-    {
-      "path": "./packages/lib1"
-    },
-    {
-      "path": "./packages/lib2"
-    }
-  ]
+  "references": []
 }
